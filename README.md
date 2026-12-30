@@ -11,8 +11,6 @@
 - Construindo e integrando aplicações com **LLMs**, **RAG** e **agentes de IA**
 - Certificado em **AWS** e **Google Cloud**, com foco em arquitetura de soluções
 - Estudando **Python**, **SQL** e engenharia de software escalável
-- Buscando oportunidades de estágio na área de TI
-- Natural de Palmeira dos Índios, Alagoas
 
 ## Habilidades
 

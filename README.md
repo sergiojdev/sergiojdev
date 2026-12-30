@@ -1,4 +1,4 @@
-<h1 align="center">Seja bem-vindo!</h1>
+<h1 align="center">Seja bem-vindo</h1>
 
 <h3 align="center">Estudante de Ciência da Computação | Estagiário de TI | IA e Computação em Nuvem</h3>
 
@@ -40,8 +40,6 @@
     <img src="https://img.shields.io/badge/GCP-Professional%20Cloud%20Architect-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="GCP Professional Cloud Architect" />
   </a>
 </div>
-
-Todas as certificações podem ser verificadas no meu [perfil do Credly](https://www.credly.com/users/sergio-junior.e8e93b42).
 
 ## Contato
 

@@ -1,37 +1,42 @@
-# Fala, eu sou o Sérgio
+<h1 align="center">Olá, eu sou o Sérgio Barros</h1>
 
-Estudo Ciência da Computação na UFAL, em Alagoas, e estagio na :upd8, onde participo de projetos de IA. No dia a dia isso quer dizer mexer com LLMs, RAG e agentes.
+<h3 align="center">Estudante de Ciência da Computação | Estagiário de TI | IA e Computação em Nuvem</h3>
 
-Gosto de entender como as coisas funcionam por baixo: do código Python ao servidor na nuvem onde ele roda. Por isso passei bastante tempo estudando AWS e GCP, e antes disso cuidei da rede do campus da UFAL.
+---
 
-## No que estou trabalhando
+## Sobre mim
 
-- Aplicações com LLMs, RAG e agentes de IA
-- Arquitetura de sistemas e infraestrutura em nuvem
-- Aprofundando em Python, SQL e engenharia de software
+- Estudante de **Ciência da Computação** na **UFAL** e técnico em Informática pelo **IFAL**
+- Estagiário de TI na **:upd8**, trabalhando com projetos de Inteligência Artificial
+- Construindo e integrando aplicações com **LLMs**, **RAG** e **agentes de IA**
+- Certificado em **AWS** e **Google Cloud**, com foco em arquitetura de soluções
+- Estudando **Python**, **SQL** e engenharia de software escalável
+- Buscando oportunidades de estágio na área de TI
+- Natural de Palmeira dos Índios, Alagoas
 
-## Stack
+## Habilidades
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+<div>
+  <img src="https://skillicons.dev/icons?i=py,js,java,html,css,git,linux,aws,gcp" height="40" alt="Tecnologias" />
+</div>
 
 ## Certificações
 
-![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Cloud_Practitioner-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![AWS Solutions Architect Associate](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![AWS Solutions Architect Professional](https://img.shields.io/badge/AWS-Solutions_Architect_Professional-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![GCP Associate Cloud Engineer](https://img.shields.io/badge/GCP-Associate_Cloud_Engineer-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![GCP Professional Cloud Architect](https://img.shields.io/badge/GCP-Professional_Cloud_Architect-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+<div>
+  <img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Cloud Practitioner" />
+  <img src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Solutions Architect Associate" />
+  <img src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Professional-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Solutions Architect Professional" />
+  <img src="https://img.shields.io/badge/GCP-Associate%20Cloud%20Engineer-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="GCP Associate Cloud Engineer" />
+  <img src="https://img.shields.io/badge/GCP-Professional%20Cloud%20Architect-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="GCP Professional Cloud Architect" />
+</div>
 
-## Vamos conversar
+## Contato
 
-Estou atrás de oportunidades de estágio em TI e sempre aberto a trocar ideia sobre IA, nuvem e tecnologia em geral.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/s%C3%A9rgio-j%C3%BAnior-7a7535239/)
-[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sergiojunior0183@gmail.com)
+<div>
+  <a href="https://www.linkedin.com/in/s%C3%A9rgio-j%C3%BAnior-7a7535239/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="LinkedIn" />
+  </a>
+  <a href="mailto:sergiojunior0183@gmail.com">
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Gmail" />
+  </a>
+</div>

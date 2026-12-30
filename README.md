@@ -1,70 +1,37 @@
-<h1 align="center">Sérgio Barros</h1>
+# Fala, eu sou o Sérgio
 
-<p align="center">
-  Estudante de Ciência da Computação (UFAL) · Estagiário de TI na :upd8<br>
-  Inteligência Artificial · Computação em Nuvem · Engenharia de Software
-</p>
+Estudo Ciência da Computação na UFAL, em Alagoas, e estagio na :upd8, onde participo de projetos de IA. No dia a dia isso quer dizer mexer com LLMs, RAG e agentes.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/s%C3%A9rgio-j%C3%BAnior-7a7535239/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:sergiojunior0183@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
-  </a>
-</p>
+Gosto de entender como as coisas funcionam por baixo: do código Python ao servidor na nuvem onde ele roda. Por isso passei bastante tempo estudando AWS e GCP, e antes disso cuidei da rede do campus da UFAL.
 
----
-
-## Sobre mim
-
-Sou estudante de Ciência da Computação na **Universidade Federal de Alagoas (UFAL)** e técnico em Informática pelo **IFAL**. Moro em Palmeira dos Índios, Alagoas.
-
-Atualmente sou estagiário de TI na **:upd8**, onde participo do desenvolvimento de soluções de Inteligência Artificial. Trabalho com a construção e a integração de aplicações baseadas em **LLMs**, arquiteturas **RAG** e **agentes de IA**, combinando Python, arquitetura de sistemas e infraestrutura em nuvem.
-
-Meu foco é a engenharia de software escalável e a aplicação prática de IA em produtos de alto impacto. Estou em busca de oportunidades de estágio na área de TI.
-
-## Foco atual
+## No que estou trabalhando
 
 - Aplicações com LLMs, RAG e agentes de IA
-- Arquitetura de sistemas e infraestrutura em nuvem (AWS e GCP)
-- Python e engenharia de software escalável
-- Banco de dados e SQL
+- Arquitetura de sistemas e infraestrutura em nuvem
+- Aprofundando em Python, SQL e engenharia de software
 
-## Tecnologias
+## Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,js,java,html,css,git,linux,aws,gcp" alt="Tecnologias" />
-</p>
-
-| Área | Tecnologias |
-| :--- | :--- |
-| Linguagens | Python, SQL, JavaScript, Java, HTML, CSS |
-| Inteligência Artificial | LLMs, RAG, agentes de IA |
-| Nuvem | AWS, Google Cloud (GCP) |
-| Sistemas e infraestrutura | Linux, redes, suporte técnico |
-| Ferramentas | Git, GitHub, Excel |
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
 ## Certificações
 
-| Certificação | Emissor |
-| :--- | :--- |
-| AWS Certified Cloud Practitioner | Amazon Web Services |
-| AWS Certified Solutions Architect – Associate | Amazon Web Services |
-| AWS Certified Solutions Architect – Professional | Amazon Web Services |
-| Associate Cloud Engineer | Google Cloud |
-| Professional Cloud Architect | Google Cloud |
+![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Cloud_Practitioner-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![AWS Solutions Architect Associate](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![AWS Solutions Architect Professional](https://img.shields.io/badge/AWS-Solutions_Architect_Professional-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![GCP Associate Cloud Engineer](https://img.shields.io/badge/GCP-Associate_Cloud_Engineer-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![GCP Professional Cloud Architect](https://img.shields.io/badge/GCP-Professional_Cloud_Architect-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
-## Experiência
+## Vamos conversar
 
-**Estagiário de TI, :upd8** (atual)
-Desenvolvimento em projetos internos e de Inteligência Artificial, além de suporte técnico a clientes.
+Estou atrás de oportunidades de estágio em TI e sempre aberto a trocar ideia sobre IA, nuvem e tecnologia em geral.
 
-**Bolsista de Gerenciamento de Redes e Infraestrutura, GTI – UFAL** (2025)
-Manutenção, configuração e organização da infraestrutura de rede do campus, e levantamento e tratamento de dados com Excel.
-
-**Organizador, ARACOMP** (2025)
-Membro da equipe de infraestrutura do evento de extensão da UFAL.
-
-**Mediador Digital, IFAL** (2021)
-Suporte aos estudantes nas ferramentas de ensino a distância.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/s%C3%A9rgio-j%C3%BAnior-7a7535239/)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sergiojunior0183@gmail.com)
